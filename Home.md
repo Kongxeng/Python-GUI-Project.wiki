@@ -3,3 +3,4 @@ Paddle Ball: Features;
    -Varies speed height and direction (angle) bounced
 -Paddle(small thin rectangle that 'reflects' the ball) [Initial]
    -Can vary the size(length) and speed of the paddle. As speed decreases length increase, but only to a certain point 
+-Score counter, whenever the ball gets past the paddle the score resets to zero. every bounce off the paddle is one point.
