@@ -1,4 +1,6 @@
 Paddle Ball: Features; Every thing in italics we don't have
+
+
 -Bouncing ball (initial)
    _-Varies speed height and direction (angle) bounced_
 -Paddle(small thin rectangle that 'reflects' the ball) [Initial]
